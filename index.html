@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pepa de Oro · El cacao fino de aroma del Ecuador</title>
+<meta name="description" content="Sitio informativo sobre el cacao fino de aroma del Ecuador: su historia, las zonas productoras, el proceso de cacao a chocolate y su importancia económica y cultural.">
+<meta name="theme-color" content="#241815">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --c900:#241815; --c800:#34231e; --c700:#4a3229;
+  --crema:#f6efe4; --crema2:#ece1d0; --papel:#fbf7f0;
+  --malva:#6e5062; --malva-s:#c9b6c1; --malva-bg:#e7dce3;
+  --musgo:#46563a; --musgo-bg:#dfe5d4;
+  --oro:#7a5c1a; --oro-b:#d2b26e;
+  --tx:#2b1f1b; --tx2:#53423b;
+  --serif:'Fraunces',Georgia,'Times New Roman',serif;
+  --sans:'Figtree',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --r:18px; --max:1180px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--crema);color:var(--tx);font:400 1.0625rem/1.7 var(--sans);overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--malva);text-underline-offset:3px}
+a:hover{color:var(--c800)}
+:focus-visible{outline:3px solid var(--oro);outline-offset:3px;border-radius:4px}
+.dark :focus-visible,header :focus-visible{outline-color:var(--oro-b)}
+.skip{position:absolute;left:12px;top:-60px;background:var(--c900);color:var(--crema);padding:10px 16px;border-radius:8px;z-index:100;font-weight:600}
+.skip:focus{top:10px}
+.wrap{width:min(var(--max),100% - 2.5rem);margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.1;margin:0 0 .6em;letter-spacing:-.01em;font-variation-settings:"opsz" 96}
+h2{font-size:clamp(2rem,6.4vw,3.5rem)}
+h3{font-size:clamp(1.3rem,3.4vw,1.7rem);line-height:1.2}
+p{margin:0 0 1.1em}
+.eyebrow{font:600 .78rem/1.5 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--oro);margin:0 0 1.1rem;display:flex;align-items:center;gap:.8rem}
+.eyebrow::before{content:"";width:34px;height:1px;background:currentColor}
+.dark .eyebrow{color:var(--oro-b)}
+.lead{font-size:clamp(1.12rem,2.6vw,1.3rem);line-height:1.65;color:var(--tx2)}
+
+/* header */
+header.top{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(36,24,21,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(210,178,110,.18)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{font:400 1.45rem/1 var(--serif);color:var(--crema);text-decoration:none;letter-spacing:.01em}
+.brand i{color:var(--oro-b)}
+#burger{background:none;border:1px solid rgba(246,239,228,.35);color:var(--crema);width:46px;height:46px;border-radius:50%;display:grid;place-items:center;cursor:pointer}
+#burger span{display:block;width:18px;height:2px;background:currentColor;border-radius:2px;transition:transform .3s,opacity .3s;position:relative}
+#burger span::before,#burger span::after{content:"";position:absolute;left:0;width:18px;height:2px;background:currentColor;border-radius:2px;transition:transform .3s}
+#burger span::before{top:-6px}#burger span::after{top:6px}
+#burger[aria-expanded="true"] span{background:transparent}
+#burger[aria-expanded="true"] span::before{transform:translateY(6px) rotate(45deg)}
+#burger[aria-expanded="true"] span::after{transform:translateY(-6px) rotate(-45deg)}
+nav#menu{position:absolute;top:64px;left:0;right:0;background:var(--c900);padding:.5rem 1.25rem 1.5rem;display:none;border-bottom:1px solid rgba(210,178,110,.25)}
+nav#menu.open{display:block}
+nav#menu a{display:block;color:var(--crema);text-decoration:none;font:500 1.1rem/1 var(--sans);padding:1.05rem .2rem;border-bottom:1px solid rgba(246,239,228,.12)}
+nav#menu a[aria-current="true"]{color:var(--oro-b)}
+nav#menu a:hover{color:var(--oro-b)}
+
+/* hero */
+.hero{background:var(--c900);color:var(--crema);padding:104px 0 64px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;width:520px;height:520px;right:-180px;top:-120px;border-radius:50%;background:radial-gradient(closest-side,rgba(110,80,98,.45),transparent);pointer-events:none}
+.hero .grid{display:grid;gap:2.6rem;align-items:center;position:relative}
+.hero h1{font-size:clamp(3rem,13vw,6.4rem);font-weight:300;margin:0 0 .35em;line-height:.98}
+.hero h1 em{font-style:italic;color:var(--oro-b);font-weight:300}
+.hero .lema{font-family:var(--serif);font-style:italic;font-size:clamp(1.2rem,3.4vw,1.55rem);color:var(--malva-s);margin:0 0 1.2rem;line-height:1.35}
+.hero p.in{max-width:34rem;color:#e4d8c8}
+.arch{border-radius:999px 999px 22px 22px;overflow:hidden;border:1px solid rgba(210,178,110,.5);padding:10px;background:rgba(246,239,228,.04)}
+.arch img{border-radius:999px 999px 14px 14px;width:100%;aspect-ratio:4/4.6;object-fit:cover}
+.hero figure{margin:0}
+.hero figcaption{font-size:.82rem;color:var(--malva-s);margin-top:.7rem;text-align:center}
+.hero figcaption small{color:var(--malva-s)}
+.btns{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.85rem 1.5rem;border-radius:999px;font:600 .98rem/1 var(--sans);text-decoration:none;border:1.5px solid var(--oro-b);color:var(--crema);transition:background .25s,color .25s,transform .25s}
+.btn.pri{background:var(--oro-b);color:var(--c900)}
+.btn:hover{transform:translateY(-2px);background:var(--crema);color:var(--c900);border-color:var(--crema)}
+
+/* vista rápida */
+.quick{display:grid;gap:1px;background:rgba(210,178,110,.3);border:1px solid rgba(210,178,110,.3);border-radius:var(--r);overflow:hidden;margin-top:3rem}
+.quick div{background:var(--c800);padding:1.4rem 1.5rem}
+.quick b{display:block;font:300 clamp(2.4rem,9vw,3.4rem)/1 var(--serif);color:var(--oro-b);margin-bottom:.35rem}
+.quick span{font-size:.95rem;color:#e4d8c8;line-height:1.45;display:block}
+
+section{padding:76px 0}
+.intro{background:var(--papel)}
+.intro .grid{display:grid;gap:2.4rem}
+.guia{display:grid;gap:1rem;margin-top:2rem;counter-reset:q}
+.guia li{list-style:none;counter-increment:q;background:var(--malva-bg);border-radius:var(--r);padding:1.2rem 1.3rem 1.2rem 4rem;position:relative;font-family:var(--serif);font-size:1.2rem;line-height:1.35;color:var(--c800)}
+.guia li::before{content:counter(q);position:absolute;left:1.2rem;top:1rem;width:2rem;height:2rem;border-radius:50%;background:var(--malva);color:#fff;display:grid;place-items:center;font:600 .95rem var(--sans)}
+ul.guia{padding:0;margin:2rem 0 0}
+figure{margin:0}
+figure img{border-radius:var(--r);width:100%}
+figcaption{font-size:.86rem;line-height:1.5;color:var(--tx2);margin-top:.7rem}
+figcaption small{color:#6a5a52}
+
+/* historia */
+.sec-h{background:var(--crema)}
+.head{max-width:46rem;margin-bottom:2.6rem}
+.bloques{display:grid;gap:2rem}
+.card{background:#fff;border:1px solid var(--crema2);border-radius:var(--r);padding:1.6rem;box-shadow:0 1px 0 rgba(36,24,21,.04)}
+.card h3{margin-bottom:.5em}
+.tag{display:inline-block;font:600 .74rem/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--musgo);background:var(--musgo-bg);padding:.45rem .7rem;border-radius:999px;margin-bottom:.9rem}
+.split{display:grid;gap:2rem;align-items:center;margin-bottom:3.5rem}
+.timeline{list-style:none;margin:2.5rem 0 0;padding:0 0 0 1.6rem;border-left:2px solid var(--malva-s);display:grid;gap:1.7rem}
+.timeline li{position:relative}
+.timeline li::before{content:"";position:absolute;left:calc(-1.6rem - 7px);top:.5rem;width:12px;height:12px;border-radius:50%;background:var(--crema);border:3px solid var(--malva)}
+.timeline time{font:400 1.8rem/1 var(--serif);color:var(--malva);display:block;margin-bottom:.3rem}
+.timeline p{margin:0;max-width:40rem}
+
+.dark{background:var(--c900);color:var(--crema)}
+.dark .lead{color:#e4d8c8}
+.stats{display:grid;gap:1px;background:rgba(210,178,110,.3);border:1px solid rgba(210,178,110,.3);border-radius:var(--r);overflow:hidden;margin-top:2rem}
+.stats div{background:var(--c800);padding:1.5rem}
+.stats b{display:block;font:300 clamp(2.2rem,8vw,3rem)/1.05 var(--serif);color:var(--oro-b)}
+.stats span{font-size:.95rem;color:#e4d8c8;display:block;margin-top:.3rem;line-height:1.45}
+.nota{font-size:.9rem;color:var(--malva-s);margin-top:1.4rem;max-width:52rem}
+.nota a{color:var(--oro-b)}
+
+/* proceso */
+.sec-p{background:var(--papel)}
+.chart{background:#fff;border:1px solid var(--crema2);border-radius:var(--r);padding:1.5rem}
+.chart h3{margin-bottom:.2em}
+.chart .sub{font-size:.9rem;color:var(--tx2);margin-bottom:1.4rem}
+.row{display:grid;grid-template-columns:7.2rem 1fr;gap:.2rem .8rem;align-items:center;margin-bottom:.8rem;font-size:.95rem}
+.row .tr{height:26px;background:var(--crema2);border-radius:6px;overflow:hidden}
+.row .fl{height:100%;width:0;background:linear-gradient(90deg,var(--malva),#8c6c7e);border-radius:6px;transition:width 1.2s cubic-bezier(.2,.7,.2,1)}
+.row .fl.mus{background:linear-gradient(90deg,var(--musgo),#5f7350)}
+.row .v{grid-column:2;font-size:.82rem;color:var(--tx2);margin-top:-.1rem;margin-bottom:.15rem}
+.pasos{display:grid;gap:1rem;counter-reset:p;padding:0;margin:2rem 0 0;list-style:none}
+.pasos li{counter-increment:p;background:#fff;border:1px solid var(--crema2);border-radius:var(--r);padding:1.3rem 1.3rem 1.3rem 4.4rem;position:relative}
+.pasos li::before{content:"0" counter(p);position:absolute;left:1.2rem;top:1rem;font:300 2rem/1 var(--serif);color:var(--oro)}
+.pasos h4{font:600 1.05rem/1.3 var(--sans);margin:0 0 .3rem;color:var(--c800)}
+.pasos p{margin:0;font-size:.98rem;color:var(--tx2);line-height:1.6}
+.galeria{display:grid;gap:1.4rem;margin-top:3rem}
+
+/* explora */
+.sec-e{background:var(--crema2)}
+.mapbox{border-radius:var(--r);overflow:hidden;border:1px solid #cdbca5;background:#fff}
+.mapbox iframe{width:100%;height:360px;border:0;display:block}
+.mapbox p{margin:0;padding:.8rem 1rem;font-size:.88rem;color:var(--tx2)}
+.datos{display:grid;gap:1rem;margin:2rem 0 3rem}
+.dato{background:var(--malva);color:#fff;border-radius:var(--r);padding:1.5rem}
+.dato:nth-child(2){background:var(--musgo)}
+.dato:nth-child(3){background:var(--c700)}
+.dato b{font:300 2.3rem/1 var(--serif);display:block;margin-bottom:.5rem;color:#f0e0b0}
+.dato p{margin:0;font-size:.98rem;line-height:1.55}
+.quiz{background:#fff;border-radius:var(--r);border:1px solid #cdbca5;padding:1.6rem}
+.quiz .meta{display:flex;justify-content:space-between;font-size:.88rem;color:var(--tx2);margin-bottom:.9rem}
+.qprog{height:6px;background:var(--crema2);border-radius:6px;overflow:hidden;margin-bottom:1.4rem}
+.qprog i{display:block;height:100%;width:0;background:var(--malva);transition:width .4s}
+.quiz h3{font-size:1.35rem}
+.opts{display:grid;gap:.7rem;margin:1.2rem 0}
+.opts button{font:500 1rem/1.4 var(--sans);text-align:left;background:var(--papel);border:1.5px solid #d8c9b3;color:var(--tx);padding:.95rem 1.1rem;border-radius:12px;cursor:pointer;transition:border-color .2s,background .2s}
+.opts button:hover:not(:disabled){border-color:var(--malva);background:var(--malva-bg)}
+.opts button.ok{background:#dfe9d3;border-color:var(--musgo);color:#243019}
+.opts button.no{background:#f1dcdc;border-color:#8c2f39;color:#5a1a21}
+.opts button:disabled{cursor:default}
+.fb{min-height:3.2rem;font-size:.97rem;color:var(--tx2);margin:0 0 1rem}
+.fb strong{color:var(--c800)}
+.nx{font:600 .98rem/1 var(--sans);background:var(--musgo);color:#fff;border:0;padding:.9rem 1.5rem;border-radius:999px;cursor:pointer}
+.nx:hover{background:var(--c800)}
+.nx[hidden]{display:none}
+.res{text-align:center;padding:1rem 0}
+.res b{font:300 4rem/1 var(--serif);color:var(--malva);display:block}
+
+/* fuentes */
+.src{display:grid;gap:1rem;margin:2rem 0 0;padding:0;list-style:none;counter-reset:s}
+.src li{counter-increment:s;background:#fff;border:1px solid var(--crema2);border-radius:var(--r);padding:1.2rem 1.3rem 1.2rem 3.8rem;position:relative;font-size:.98rem;line-height:1.55;overflow-wrap:anywhere}
+.src li::before{content:counter(s);position:absolute;left:1.1rem;top:1.05rem;width:1.9rem;height:1.9rem;border-radius:50%;background:var(--musgo);color:#fff;display:grid;place-items:center;font:600 .9rem var(--sans)}
+.src cite{font-style:normal;font-weight:600;color:var(--c800)}
+.src .meta{display:block;color:var(--tx2);font-size:.9rem}
+.cred{width:100%;border-collapse:collapse;font-size:.9rem;margin-top:1rem}
+.cred th,.cred td{text-align:left;padding:.7rem .6rem;border-bottom:1px solid var(--crema2);vertical-align:top;overflow-wrap:anywhere}
+.cred th{font-weight:600;color:var(--c800)}
+.tablewrap{overflow-x:auto}
+.aclar{background:var(--malva-bg);border-radius:var(--r);padding:1.4rem 1.5rem;margin-top:2rem}
+.aclar h3{font-size:1.2rem}
+.aclar ul{margin:0;padding-left:1.2rem}
+.aclar li{margin-bottom:.6rem;font-size:.96rem;line-height:1.55}
+footer{background:var(--c900);color:#e4d8c8;padding:44px 0;text-align:center;font-size:.95rem}
+footer b{font:400 1.4rem var(--serif);color:var(--crema);display:block;margin-bottom:.4rem}
+
+/* reveal */
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .rv{opacity:1;transform:none;transition:none}
+  .row .fl{transition:none}
+  *{animation:none!important}
+}
+
+@media (min-width:760px){
+  .quick{grid-template-columns:repeat(3,1fr)}
+  .stats{grid-template-columns:repeat(3,1fr)}
+  .bloques{grid-template-columns:1fr 1fr}
+  .datos{grid-template-columns:repeat(3,1fr)}
+  .galeria{grid-template-columns:1fr 1fr}
+  .pasos{grid-template-columns:1fr 1fr}
+  .src{grid-template-columns:1fr 1fr}
+}
+@media (min-width:980px){
+  #burger{display:none}
+  nav#menu{position:static;display:flex!important;background:none;padding:0;border:0;gap:.2rem}
+  nav#menu a{border:0;padding:.7rem .95rem;font-size:.95rem;border-radius:999px}
+  nav#menu a[aria-current="true"]{background:rgba(210,178,110,.16)}
+  .hero{padding:130px 0 90px}
+  .hero .grid{grid-template-columns:1.15fr .85fr;gap:4rem}
+  .intro .grid{grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+  .split{grid-template-columns:1fr 1fr;gap:4rem}
+  .split.rev>*:first-child{order:2}
+  section{padding:104px 0}
+  .mapbox iframe{height:440px}
+  .exgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:start}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#inicio">Pepa de <i>Oro</i></a>
+    <button id="burger" aria-expanded="false" aria-controls="menu" aria-label="Abrir el menú"><span></span></button>
+    <nav id="menu" aria-label="Principal">
+      <a href="#inicio">Inicio</a>
+      <a href="#historia">Historia</a>
+      <a href="#proceso">Zonas y proceso</a>
+      <a href="#explora">Explora</a>
+      <a href="#fuentes">Fuentes</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+
+<!-- INICIO -->
+<section id="inicio" class="hero dark" style="padding-bottom:64px">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <p class="eyebrow">El cacao fino de aroma del Ecuador</p>
+        <h1>Pepa de <em>Oro</em></h1>
+        <p class="lema">Un aroma con 5.300 años de historia, nacido en el Ecuador.</p>
+        <p class="in">Este sitio cuenta cómo un fruto de la Amazonía llegó a ser la «pepa de oro» del país: dónde se cultiva hoy, cómo se transforma en chocolate y por qué importa tanto para miles de familias ecuatorianas.</p>
+        <div class="btns">
+          <a class="btn pri" href="#historia">Empezar el recorrido</a>
+          <a class="btn" href="#explora">Probar el cuestionario</a>
+        </div>
+      </div>
+      <figure class="rv">
+        <div class="arch"><img src="images/hero-granos-tostados.jpg" width="1600" height="1066" alt="Cuenco de barro lleno de granos de cacao tostados, de color marrón oscuro, listos para moler."></div>
+        <figcaption>Granos de cacao tostados, listos para el molino. <small>Foto: ElmerGuevara, CC BY-SA 3.0.</small></figcaption>
+      </figure>
+    </div>
+
+    <div class="quick rv" aria-label="Vista rápida: tres datos">
+      <div><b>5.300</b><span>años de antigüedad del uso de cacao hallado en el sureste del Ecuador, el más antiguo conocido en América.</span></div>
+      <div><b>3.º</b><span>lugar de Ecuador entre los exportadores mundiales de cacao en grano en 2023, con el 12 % del mercado.</span></div>
+      <div><b>75 %</b><span>de las exportaciones de cacao del país que la ICCO clasifica como «fino o de aroma» (decisión de abril de 2024).</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="intro" aria-labelledby="t-intro">
+  <div class="wrap grid">
+    <div class="rv">
+      <p class="eyebrow">Introducción</p>
+      <h2 id="t-intro">Más que una materia prima</h2>
+      <p class="lead">El cacao llegó a los mercados del mundo como un grano más, pero el que nace en Ecuador tiene fama por su perfume: notas florales y frutales que lo distinguen del cacao «corriente». A eso se le llama <strong>cacao fino de aroma</strong>.</p>
+      <p>Detrás de esa palabra hay una historia larguísima, paisajes de la Costa y de la Amazonía, un trabajo artesanal que va de la mazorca a la tableta y una actividad de la que dependen más de 400 mil personas. En las cinco secciones de este sitio puedes recorrerlo paso a paso.</p>
+      <ul class="guia" aria-label="Tres preguntas guía">
+        <li>¿Dónde empezó la historia del cacao y qué pasó con el «boom» de la pepa de oro?</li>
+        <li>¿Qué provincias lo producen hoy y cómo se convierte un fruto en chocolate?</li>
+        <li>¿Qué peso tiene el cacao en la economía y la vida de las familias ecuatorianas?</li>
+      </ul>
+    </div>
+    <figure class="rv">
+      <img src="images/mazorca-abierta.jpg" width="1600" height="1200" alt="Una mazorca de cacao abierta a la mitad que muestra las semillas cubiertas de pulpa blanca, sostenida con las manos." loading="lazy">
+      <figcaption>Por dentro, la mazorca guarda las semillas envueltas en una pulpa blanca y dulce. <small>Foto ilustrativa, no tomada en Ecuador. Autor: usuario «കാക്കര», CC BY-SA 3.0.</small></figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- TEMA 1: HISTORIA -->
+<section id="historia" class="sec-h" aria-labelledby="t-hist">
+  <div class="wrap">
+    <div class="head rv">
+      <p class="eyebrow">Tema 1 · Historia</p>
+      <h2 id="t-hist">De la Amazonía al mundo</h2>
+      <p class="lead">Ecuador no solo produce cacao: es uno de los lugares donde la humanidad empezó a usarlo.</p>
+    </div>
+
+    <div class="split">
+      <div class="rv">
+        <span class="tag">El origen</span>
+        <h3>Cacao hace 5.300 años</h3>
+        <p>Un equipo internacional de investigadores encontró en el sitio arqueológico Santa Ana-La Florida, en el sureste del Ecuador, restos de almidón, residuos de teobromina y ADN antiguo de cacao. Con esas tres pruebas calcularon que se usaba hace unos 5.300 años.</p>
+        <p>Es la evidencia más antigua del uso de cacao en América y sugiere que la Alta Amazonía fue el primer centro de domesticación de la planta. Hasta entonces se pensaba que había empezado en Mesoamérica.</p>
+      </div>
+      <figure class="rv">
+        <img src="images/historia-1907.jpg" width="1154" height="1002" alt="Fotografía antigua en blanco y negro de recolectores entre los árboles de cacao de una plantación del Ecuador, con largas varas para cortar las mazorcas." loading="lazy">
+        <figcaption>Recolectores de mazorcas en el Ecuador, hacia 1907 (imagen estereoscópica). <small>Library of Congress / American Stereoscopic Company, dominio público.</small></figcaption>
+      </figure>
+    </div>
+
+    <ol class="timeline rv" aria-label="Línea de tiempo del cacao en Ecuador">
+      <li><time>1870–1925</time><p><strong>El «boom» de la pepa de oro.</strong> A finales del siglo XIX e inicios del XX, Ecuador fue el mayor exportador mundial de cacao, con entre un tercio y la mitad del mercado. Las exportaciones salían sobre todo hacia Londres y Hamburgo.</p></li>
+      <li><time>1916</time><p><strong>El pico y la caída.</strong> Se alcanzó un récord de un millón de quintales exportados, pero la participación mundial del país ya había bajado al 16 % por la competencia de Ghana y Brasil.</p></li>
+      <li><time>1919–1922</time><p><strong>Las enfermedades.</strong> En 1919 apareció la monilia en Balao y en 1922 el hongo de la escoba de bruja. Ambos golpearon las plantaciones y cerraron el ciclo de bonanza.</p></li>
+      <li><time>Hoy</time><p><strong>Un nuevo auge.</strong> Entre 2021 y 2025 las exportaciones de cacao y derivados pasaron de unos 951 millones de dólares a 4.668 millones, según cifras del Banco Central citadas por El Diario.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="dark" aria-labelledby="t-eco" style="padding-top:72px">
+  <div class="wrap">
+    <div class="head rv">
+      <p class="eyebrow">Importancia económica y social</p>
+      <h2 id="t-eco">Un cultivo que sostiene familias</h2>
+      <p class="lead">El cacao es uno de los rubros más representativos de la economía ecuatoriana, y lo cultivan sobre todo pequeños productores.</p>
+    </div>
+    <div class="stats rv">
+      <div><b data-count="409727">409.727</b><span>personas participan en el proceso productivo del cultivo (estimación del MAG para 2023).</span></div>
+      <div><b>87 %</b><span>de los productores trabaja plantaciones de menos de 5 hectáreas.</span></div>
+      <div><b data-count="0.73" data-dec="2">0,73</b><span>toneladas por hectárea: en 2023 Ecuador fue el país con mayor productividad del mundo, según el MAG.</span></div>
+    </div>
+    <p class="nota rv">En 2023 se exportaron 396.042 toneladas por USD 1.320 millones, el 6 % de las exportaciones no petroleras (MAG, con datos del Banco Central). El salto de 2024 y 2025 se debe, en buena parte, a los altos precios internacionales, según la asociación de exportadores Anecacao. Ver <a href="#aclaraciones">aclaraciones sobre las cifras</a>.</p>
+  </div>
+</section>
+
+<!-- TEMA 2: ZONAS Y PROCESO -->
+<section id="proceso" class="sec-p" aria-labelledby="t-proc">
+  <div class="wrap">
+    <div class="head rv">
+      <p class="eyebrow">Tema 2 · Zonas y proceso</p>
+      <h2 id="t-proc">Del árbol a la tableta</h2>
+      <p class="lead">El cacao se cultiva en 23 de las 24 provincias, pero se concentra en la Costa. Después de cosecharlo, falta mucho trabajo antes de llegar al chocolate.</p>
+    </div>
+
+    <div class="split">
+      <div class="chart rv" id="grafico">
+        <h3>Producción por provincia, 2023</h3>
+        <p class="sub">Toneladas de cacao (MAG, con datos de INEC-ESPAC). Total nacional: 379.584 t.</p>
+        <div id="barras" role="list"></div>
+      </div>
+      <div class="rv">
+        <span class="tag">Dónde se cultiva</span>
+        <h3>La Costa manda, la Amazonía crece</h3>
+        <p>Cuatro provincias costeñas —Los Ríos, Manabí, Esmeraldas y Guayas— reúnen la mayor parte de la producción. Les siguen Santo Domingo de los Tsáchilas y Sucumbíos, en la Amazonía, además de otras 15 provincias con volúmenes menores.</p>
+        <p>La variedad tradicional del país es la «Nacional», que la ICCO describe como un árbol de tipo Forastero que produce, aun así, cacao fino de aroma. En la Amazonía también hay ferias que promocionan el cacao y el chocolate de la región.</p>
+      </div>
+    </div>
+
+    <div class="galeria">
+      <figure class="rv"><img src="images/plantacion-guayas.jpg" width="1600" height="1200" alt="Camino de tierra junto a una finca de cacao en la provincia del Guayas, con filas de árboles y un letrero de entrada bajo un cielo nublado." loading="lazy"><figcaption>Una finca cacaotera en la provincia del Guayas. <small>Foto: Arabsalam, CC BY-SA 4.0.</small></figcaption></figure>
+      <figure class="rv"><img src="images/feria-archidona.jpg" width="1600" height="900" alt="Mesa con barras de chocolate de muchos colores y paquetes de productos de cacao en una feria de Archidona, en la Amazonía ecuatoriana." loading="lazy"><figcaption>Feria del Cacao y Chocolate de Archidona (Napo), 2015. <small>Foto: David C. S., CC BY-SA 4.0.</small></figcaption></figure>
+    </div>
+
+    <div class="head rv" style="margin-top:4.5rem">
+      <span class="tag">El proceso</span>
+      <h3 style="font-size:clamp(1.7rem,5vw,2.6rem)">Seis pasos de la mazorca al chocolate</h3>
+      <p>Descripción general: los tiempos y las técnicas cambian según cada productor y cada fábrica.</p>
+    </div>
+    <ol class="pasos">
+      <li class="rv"><h4>Cosecha</h4><p>Las mazorcas maduras se cortan a mano del árbol y se abren para sacar las semillas con su pulpa.</p></li>
+      <li class="rv"><h4>Fermentación</h4><p>Las semillas se dejan fermentar en cajones o montones. Allí se desarrollan los precursores del sabor y del aroma.</p></li>
+      <li class="rv"><h4>Secado</h4><p>Los granos se extienden al sol o en secadoras y se remueven hasta que pierden la humedad y se pueden guardar.</p></li>
+      <li class="rv"><h4>Tostado</h4><p>Con el calor se afinan los aromas y se suelta la cáscara, que luego se separa de la almendra.</p></li>
+      <li class="rv"><h4>Molienda y refinado</h4><p>La almendra se muele hasta formar una pasta líquida de cacao, que se refina para que quede suave.</p></li>
+      <li class="rv"><h4>Moldeado</h4><p>La masa se templa, se vierte en moldes y, al enfriarse, se convierte en tabletas o bombones.</p></li>
+    </ol>
+
+    <div class="galeria">
+      <figure class="rv"><img src="images/secado-granos.jpg" width="1600" height="1066" alt="Mujeres seleccionan con las manos granos de cacao extendidos sobre una mesa de secado, entre palmeras." loading="lazy"><figcaption>El secado: los granos se extienden y se revisan a mano. <small>Foto tomada en Ghana, ilustrativa. Fotógrafo oficial de la Embajada de EE. UU. en Ghana, dominio público.</small></figcaption></figure>
+      <figure class="rv"><img src="images/chocolate-pacari.jpg" width="1600" height="900" alt="Exhibidor de barras de chocolate de una marca ecuatoriana en un restaurante rodeado de vegetación, en Archidona." loading="lazy"><figcaption>Barras de chocolate ecuatoriano en un restaurante de Archidona. <small>Foto: David C. S., CC BY-SA 4.0.</small></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- EXPLORA -->
+<section id="explora" class="sec-e" aria-labelledby="t-exp">
+  <div class="wrap">
+    <div class="head rv">
+      <p class="eyebrow">Explora</p>
+      <h2 id="t-exp">Mapa, datos y cuestionario</h2>
+      <p class="lead">Ubica la zona de mayor producción, descubre tres datos curiosos y comprueba cuánto aprendiste.</p>
+    </div>
+
+    <div class="mapbox rv">
+      <iframe title="Mapa de OpenStreetMap con la costa del Ecuador y un marcador en Babahoyo, provincia de Los Ríos" src="https://www.openstreetmap.org/export/embed.html?bbox=-81.4%2C-3.4%2C-77.6%2C0.8&amp;layer=mapnik&amp;marker=-1.8017%2C-79.5344" loading="lazy"></iframe>
+      <p>El marcador señala Babahoyo, capital de Los Ríos, la provincia con mayor producción de cacao en 2023. <a href="https://www.openstreetmap.org/?mlat=-1.8017&amp;mlon=-79.5344#map=7/-1.5/-79" target="_blank" rel="noopener">Ver el mapa más grande</a> · © colaboradores de OpenStreetMap.</p>
+    </div>
+
+    <div class="datos">
+      <div class="dato rv"><b>1 millón</b><p>de quintales de cacao se exportaron en 1916, el récord del primer «boom».</p></div>
+      <div class="dato rv"><b>~20 %</b><p>de los ingresos del Estado venía, en esa época, del impuesto a la exportación de cacao.</p></div>
+      <div class="dato rv"><b>35.000</b><p>trabajadores, aproximadamente, llegaron a emplearse en las plantaciones durante la bonanza.</p></div>
+    </div>
+
+    <div class="exgrid">
+      <figure class="rv"><img src="images/mapa-arriba.jpg" width="1600" height="1200" alt="Mapa del Ecuador impreso en una tabla de madera con el texto «Dark Arriba Chocolate», que resalta algunas provincias." loading="lazy"><figcaption>Un mapa del Ecuador en un exhibidor de chocolate «Arriba». <small>Foto: David Adam Kess, CC BY-SA 4.0.</small></figcaption></figure>
+
+      <div class="quiz rv" id="quiz" aria-live="polite">
+        <div class="meta"><span id="qn">Pregunta 1 de 5</span><span id="qs">Puntaje: 0</span></div>
+        <div class="qprog"><i id="qp"></i></div>
+        <h3 id="qt"></h3>
+        <div class="opts" id="qo"></div>
+        <p class="fb" id="qf"></p>
+        <button class="nx" id="qx" hidden>Siguiente</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FUENTES -->
+<section id="fuentes" aria-labelledby="t-fu">
+  <div class="wrap">
+    <div class="head rv">
+      <p class="eyebrow">Fuentes</p>
+      <h2 id="t-fu">De dónde sale la información</h2>
+      <p class="lead">Los textos de este sitio están redactados con palabras propias a partir de estas fuentes, consultadas el 18 de diciembre de 2026.</p>
+    </div>
+    <ol class="src">
+      <li class="rv"><cite>Boletín situacional del cultivo de cacao 2023</cite><span class="meta">Ministerio de Agricultura y Ganadería del Ecuador (MAG), cifras actualizadas a junio de 2024.</span><a href="https://sipa.agricultura.gob.ec/boletines/situacionales/2023/boletin_situacional_cacao_2023.pdf" target="_blank" rel="noopener">sipa.agricultura.gob.ec/…/boletin_situacional_cacao_2023.pdf</a></li>
+      <li class="rv"><cite>Fine or flavour cocoa (Cacao fino o de aroma)</cite><span class="meta">Organización Internacional del Cacao (ICCO); decisión del Consejo de abril de 2024.</span><a href="https://www.icco.org/fine-or-flavor-cocoa/" target="_blank" rel="noopener">icco.org/fine-or-flavor-cocoa</a></li>
+      <li class="rv"><cite>The use and domestication of Theobroma cacao during the mid-Holocene in the upper Amazon</cite><span class="meta">S. Zarrillo y otros, revista Nature Ecology &amp; Evolution, 29 de octubre de 2018.</span><a href="https://doi.org/10.1038/s41559-018-0697-x" target="_blank" rel="noopener">doi.org/10.1038/s41559-018-0697-x</a></li>
+      <li class="rv"><cite>El «boom» del cacao ecuatoriano (1870-1925)</cite><span class="meta">Diario El Comercio (publicado por Carolina Vasco), 28 de julio de 2018; texto tomado del libro «Crónicas de la historia».</span><a href="https://www.elcomercio.com/tendencias/boom-cacao-ecuatoriano-colonia-economia.html" target="_blank" rel="noopener">elcomercio.com/…/boom-cacao-ecuatoriano-colonia-economia</a></li>
+      <li class="rv"><cite>Cacao, principal fuente de divisas del agro: exportaciones crecen 29 %</cite><span class="meta">Allen Panchana, diario El Diario (Manabí), 1 de marzo de 2026.</span><a href="https://www.eldiario.ec/ecuador/cacao-principal-fuente-de-divisas-del-agro-exportaciones-crecen-29-01032026/" target="_blank" rel="noopener">eldiario.ec/…/cacao-principal-fuente-de-divisas-del-agro</a></li>
+      <li class="rv"><cite>Category:Chocolate of Ecuador y categorías de cacao</cite><span class="meta">Wikimedia Commons, Fundación Wikimedia: fuente de las fotografías de licencia libre.</span><a href="https://commons.wikimedia.org/wiki/Category:Chocolate_of_Ecuador" target="_blank" rel="noopener">commons.wikimedia.org/wiki/Category:Chocolate_of_Ecuador</a></li>
+    </ol>
+
+    <div class="aclar rv" id="aclaraciones">
+      <h3>Aclaraciones sobre las cifras</h3>
+      <ul>
+        <li><strong>¿Qué porcentaje del cacao fino del mundo es ecuatoriano?</strong> En la prensa circulan porcentajes que van desde algo más de la mitad hasta cerca del 70 %, y no coinciden entre sí. Por eso aquí se usan solo datos de la ICCO: Ecuador es uno de los tres principales exportadores de cacao fino o de aroma y el 75 % de sus exportaciones de grano se clasifica como tal.</li>
+        <li><strong>Exportaciones de 2023.</strong> El MAG reporta 396.042 toneladas y USD 1.320 millones; la tabla de El Diario, con datos de Anecacao, Banco Central y Fedexpor, da 410.733 toneladas y USD 1.361 millones. La diferencia viene de qué productos se incluyen; aquí se cita el MAG.</li>
+        <li><strong>Provincias.</strong> El MAG indica que se produce cacao en 23 de las 24 provincias; El Diario habla de las 24. Se usa la cifra oficial del MAG.</li>
+      </ul>
+    </div>
+
+    <h3 style="margin-top:3rem">Créditos de las imágenes</h3>
+    <p>Todas las imágenes se descargaron de Wikimedia Commons y se redujeron de tamaño. Se respetan sus licencias: CC BY-SA exige dar el crédito y compartir igual.</p>
+    <div class="tablewrap">
+    <table class="cred">
+      <thead><tr><th>Imagen</th><th>Autor</th><th>Licencia</th></tr></thead>
+      <tbody>
+        <tr><td>Granos de cacao tostados</td><td>ElmerGuevara</td><td>CC BY-SA 3.0</td></tr>
+        <tr><td>Mazorca abierta</td><td>usuario «കാക്കര»</td><td>CC BY-SA 3.0</td></tr>
+        <tr><td>Recolectores, hacia 1907</td><td>Library of Congress / American Stereoscopic Company</td><td>Dominio público</td></tr>
+        <tr><td>Finca cacaotera en Guayas</td><td>Arabsalam</td><td>CC BY-SA 4.0</td></tr>
+        <tr><td>Feria del Chocolate, Archidona</td><td>David C. S.</td><td>CC BY-SA 4.0</td></tr>
+        <tr><td>Secado de granos (Ghana)</td><td>Fotógrafo oficial de la Embajada de EE. UU. en Ghana</td><td>Dominio público</td></tr>
+        <tr><td>Barras de chocolate, Archidona</td><td>David C. S.</td><td>CC BY-SA 4.0</td></tr>
+        <tr><td>Mapa «Dark Arriba Chocolate»</td><td>David Adam Kess</td><td>CC BY-SA 4.0</td></tr>
+        <tr><td>Bombones de chocolate, Quito</td><td>David Adam Kess</td><td>CC BY-SA 4.0</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <figure class="rv" style="margin-top:2.5rem;max-width:34rem">
+      <img src="images/bombones-quito.jpg" width="1600" height="1200" alt="Bandeja de bombones de chocolate artesanales con forma de rosa, brillantes y de color marrón, en una pastelería de Quito." loading="lazy">
+      <figcaption>Bombones artesanales de chocolate en el Centro Histórico de Quito. <small>Foto: David Adam Kess, CC BY-SA 4.0.</small></figcaption>
+    </figure>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>Pepa de Oro</b>
+    Unidad Educativa «Carmen Mora de Encalada» · Año lectivo 2026–2027
+  </div>
+</footer>
+
+<script>
+(function(){
+  var root=document.documentElement; root.classList.add('js');
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* menú */
+  var burger=document.getElementById('burger'), menu=document.getElementById('menu');
+  function setMenu(o){menu.classList.toggle('open',o);burger.setAttribute('aria-expanded',o);burger.setAttribute('aria-label',o?'Cerrar el menú':'Abrir el menú');}
+  burger.addEventListener('click',function(){setMenu(burger.getAttribute('aria-expanded')!=='true')});
+  menu.addEventListener('click',function(e){if(e.target.tagName==='A')setMenu(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')setMenu(false)});
+
+  /* enlace activo */
+  var links=[].slice.call(menu.querySelectorAll('a')), secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))});
+  function active(){
+    var y=window.scrollY+120, cur=0;
+    secs.forEach(function(s,i){if(s.offsetTop<=y)cur=i});
+    if(window.innerHeight+window.scrollY>=document.body.scrollHeight-4)cur=secs.length-1;
+    links.forEach(function(a,i){if(i===cur)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')});
+  }
+  window.addEventListener('scroll',active,{passive:true});active();
+
+  /* revelar al hacer scroll */
+  var rv=[].slice.call(document.querySelectorAll('.rv'));
+  if(reduce||!('IntersectionObserver' in window)){rv.forEach(function(e){e.classList.add('in')})}
+  else{
+    var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+    rv.forEach(function(e){io.observe(e)});
+  }
+
+  /* contadores */
+  function fmt(n,d){return n.toLocaleString('es-EC',{minimumFractionDigits:d||0,maximumFractionDigits:d||0})}
+  document.querySelectorAll('[data-count]').forEach(function(el){
+    var to=parseFloat(el.dataset.count),d=parseInt(el.dataset.dec||0,10);
+    if(reduce||!('IntersectionObserver' in window)){el.textContent=fmt(to,d);return}
+    var o=new IntersectionObserver(function(es){if(es[0].isIntersecting){o.disconnect();var t0=null;(function f(t){if(!t0)t0=t;var p=Math.min((t-t0)/1400,1);el.textContent=fmt(to*(1-Math.pow(1-p,3)),d);if(p<1)requestAnimationFrame(f)})(performance.now())}},{threshold:.6});
+    o.observe(el);
+  });
+
+  /* gráfico de barras */
+  var datos=[['Los Ríos',97471],['Manabí',71754],['Esmeraldas',58965],['Guayas',53497],['Santo Domingo',19643],['Sucumbíos',12781],['Otras 15 prov.',65472]];
+  var max=97471, box=document.getElementById('barras'), fills=[];
+  datos.forEach(function(d,i){
+    var r=document.createElement('div');r.className='row';r.setAttribute('role','listitem');
+    r.innerHTML='<span>'+d[0]+'</span><div class="tr"><div class="fl'+(i>3?' mus':'')+'"></div></div><span class="v">'+fmt(d[1])+' t</span>';
+    box.appendChild(r);fills.push([r.querySelector('.fl'),d[1]]);
+  });
+  function grow(){fills.forEach(function(f){f[0].style.width=(f[1]/max*100)+'%'})}
+  if(reduce||!('IntersectionObserver' in window)){grow()}
+  else{var g=new IntersectionObserver(function(es){if(es[0].isIntersecting){g.disconnect();setTimeout(grow,150)}},{threshold:.3});g.observe(document.getElementById('grafico'))}
+
+  /* cuestionario */
+  var Q=[
+   {q:'¿Hace cuántos años se usaba ya el cacao en el sitio Santa Ana-La Florida, en el sureste del Ecuador?',o:['Unos 500 años','Unos 1.200 años','Unos 5.300 años','Unos 10.000 años'],a:2,e:'Los análisis de almidón, teobromina y ADN antiguo ubican ese uso hace unos 5.300 años, el más antiguo conocido en América.'},
+   {q:'¿Qué enfermedad apareció en Balao hacia 1919 y marcó el inicio de la caída del primer «boom» cacaotero?',o:['La monilia','La roya','El moko','El mal de Panamá'],a:0,e:'La monilia afectó a la variedad trinitaria; en 1922 se sumó el hongo de la escoba de bruja.'},
+   {q:'¿Qué provincia tuvo la mayor producción de cacao en 2023, según el MAG?',o:['Guayas','Los Ríos','Esmeraldas','Sucumbíos'],a:1,e:'Los Ríos produjo unas 97.471 toneladas, seguida por Manabí con 71.754.'},
+   {q:'¿Qué lugar ocupó Ecuador entre los exportadores mundiales de cacao en grano en 2023?',o:['Primero','Segundo','Tercero','Décimo'],a:2,e:'Fue el tercero, con el 12 % del mercado, después de Costa de Marfil y Ghana.'},
+   {q:'Según la ICCO, ¿qué porcentaje de las exportaciones de cacao de Ecuador se clasifica como fino o de aroma?',o:['25 %','50 %','75 %','100 %'],a:2,e:'La decisión del Consejo de abril de 2024 fija ese porcentaje en 75 %.'}
+  ];
+  var i=0,sc=0,qn=document.getElementById('qn'),qs=document.getElementById('qs'),qp=document.getElementById('qp'),qt=document.getElementById('qt'),qo=document.getElementById('qo'),qf=document.getElementById('qf'),qx=document.getElementById('qx');
+  function show(){
+    var c=Q[i];qn.textContent='Pregunta '+(i+1)+' de '+Q.length;qs.textContent='Puntaje: '+sc;qp.style.width=(i/Q.length*100)+'%';
+    qt.textContent=c.q;qo.innerHTML='';qf.textContent='';qx.hidden=true;
+    c.o.forEach(function(t,k){var b=document.createElement('button');b.type='button';b.textContent=t;b.addEventListener('click',function(){pick(k)});qo.appendChild(b)});
+  }
+  function pick(k){
+    var c=Q[i],bs=qo.querySelectorAll('button');
+    bs.forEach(function(b,j){b.disabled=true;if(j===c.a)b.classList.add('ok')});
+    if(k===c.a){sc++;qf.innerHTML='<strong>¡Correcto!</strong> '+c.e}else{bs[k].classList.add('no');qf.innerHTML='<strong>No exactamente.</strong> '+c.e}
+    qs.textContent='Puntaje: '+sc;qx.textContent=i===Q.length-1?'Ver resultado':'Siguiente';qx.hidden=false;qx.focus();
+  }
+  qx.addEventListener('click',function(){
+    i++;
+    if(i<Q.length){show();return}
+    qp.style.width='100%';qn.textContent='Resultado';
+    var m=sc===5?'¡Excelente! Eres una experta del cacao.':sc>=3?'¡Muy bien! Ya conoces lo esencial.':'Buen intento. Repasa las secciones y vuelve a probar.';
+    qt.textContent='Terminaste el cuestionario';qo.innerHTML='<div class="res"><b>'+sc+' / '+Q.length+'</b><p>'+m+'</p></div>';
+    qf.textContent='';qx.textContent='Intentar de nuevo';qx.hidden=false;
+    qx.onclick=function(){i=0;sc=0;qx.onclick=null;show()};
+  });
+  show();
+})();
+</script>
+</body>
+</html>
